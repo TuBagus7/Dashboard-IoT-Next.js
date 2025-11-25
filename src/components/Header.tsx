@@ -8,16 +8,16 @@ export function Header() {
           Weather Station
         </h1>
         <div className="flex justify-center md:justify-start items-center gap-1">
-          <Icons.currentLocation className="w-6 h-6 md:block"/>
+          <Icons.currentLocation className="w-6 h-6 md:block" />
 
           <p className="text-sm md:text-xl text-shadow shadow-slate-800 ">
-            California,Buena Park, CA 90621
+            Pekanbaru, Indonesia
           </p>
         </div>
       </div>
       <div className="flex flex-col  justify-center items-center text-center">
         <h1 className="text-xl md:text-3xl">Forecasts</h1>
-        <Icons.cloudStorm className="w-6 h-6 md:w-12 md:h-12"/>
+        <Icons.cloudStorm className="w-6 h-6 md:w-12 md:h-12" />
       </div>
     </div>
   );
